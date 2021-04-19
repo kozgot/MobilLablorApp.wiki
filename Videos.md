@@ -1,1 +1,2 @@
-* Lab4 (architecture) - [lab4_video](https://drive.google.com/file/d/1yx3zVVINag1FAM-ombqffBKz5b5HCtS6/view?usp=sharing)
+* Lab4 (architecture) - [lab4 Video](https://drive.google.com/file/d/1yx3zVVINag1FAM-ombqffBKz5b5HCtS6/view?usp=sharing)
+* Lab5 (network & ORM) - [lab5 Video](https://drive.google.com/drive/folders/1ncQVop-UaFaEedADVi8_GgghS6Ur6yVL)
